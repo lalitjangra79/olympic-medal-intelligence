@@ -1,0 +1,1080 @@
+{
+  "totals": {
+    "editions": 54,
+    "nations": 99,
+    "sports": 50,
+    "golds": 7446,
+    "medals": 22338
+  },
+  "hostLift": [
+    {
+      "noc": "JPN",
+      "name": "Japan",
+      "year": 2020,
+      "season": 0,
+      "city": "Tokyo",
+      "golds": 38,
+      "baseline": 7,
+      "lift": 5.46
+    },
+    {
+      "noc": "CHN",
+      "name": "China",
+      "year": 2008,
+      "season": 0,
+      "city": "Beijing",
+      "golds": 40,
+      "baseline": 9.5,
+      "lift": 4.2
+    },
+    {
+      "noc": "CHN",
+      "name": "China",
+      "year": 2022,
+      "season": 1,
+      "city": "Beijing",
+      "golds": 21,
+      "baseline": 5.7,
+      "lift": 3.69
+    },
+    {
+      "noc": "RUS",
+      "name": "Russia / USSR",
+      "year": 1980,
+      "season": 0,
+      "city": "Moscow",
+      "golds": 40,
+      "baseline": 11.4,
+      "lift": 3.49
+    },
+    {
+      "noc": "GRE",
+      "name": "Greece",
+      "year": 2004,
+      "season": 0,
+      "city": "Athens",
+      "golds": 5,
+      "baseline": 1.5,
+      "lift": 3.41
+    },
+    {
+      "noc": "GBR",
+      "name": "Great Britain",
+      "year": 2012,
+      "season": 0,
+      "city": "London",
+      "golds": 54,
+      "baseline": 16.6,
+      "lift": 3.25
+    },
+    {
+      "noc": "FRA",
+      "name": "France",
+      "year": 2024,
+      "season": 0,
+      "city": "Paris",
+      "golds": 30,
+      "baseline": 11,
+      "lift": 2.73
+    },
+    {
+      "noc": "AUS",
+      "name": "Australia",
+      "year": 2000,
+      "season": 0,
+      "city": "Sydney",
+      "golds": 22,
+      "baseline": 8.1,
+      "lift": 2.7
+    },
+    {
+      "noc": "BRA",
+      "name": "Brazil",
+      "year": 2016,
+      "season": 0,
+      "city": "Rio de Janeiro",
+      "golds": 11,
+      "baseline": 4.1,
+      "lift": 2.7
+    },
+    {
+      "noc": "KOR",
+      "name": "South Korea",
+      "year": 1988,
+      "season": 0,
+      "city": "Seoul",
+      "golds": 14,
+      "baseline": 5.3,
+      "lift": 2.65
+    },
+    {
+      "noc": "CAN",
+      "name": "Canada",
+      "year": 2010,
+      "season": 1,
+      "city": "Vancouver",
+      "golds": 13,
+      "baseline": 4.9,
+      "lift": 2.65
+    },
+    {
+      "noc": "ESP",
+      "name": "Spain",
+      "year": 1992,
+      "season": 0,
+      "city": "Barcelona",
+      "golds": 10,
+      "baseline": 3.8,
+      "lift": 2.61
+    },
+    {
+      "noc": "BEL",
+      "name": "Belgium",
+      "year": 1920,
+      "season": 0,
+      "city": "Antwerp",
+      "golds": 2,
+      "baseline": 0.9,
+      "lift": 2.32
+    },
+    {
+      "noc": "USA",
+      "name": "United States",
+      "year": 2002,
+      "season": 1,
+      "city": "Salt Lake City",
+      "golds": 23,
+      "baseline": 9.9,
+      "lift": 2.32
+    },
+    {
+      "noc": "CAN",
+      "name": "Canada",
+      "year": 1976,
+      "season": 0,
+      "city": "Montreal",
+      "golds": 10,
+      "baseline": 4.6,
+      "lift": 2.18
+    },
+    {
+      "noc": "AUT",
+      "name": "Austria",
+      "year": 1976,
+      "season": 1,
+      "city": "Innsbruck",
+      "golds": 6,
+      "baseline": 2.9,
+      "lift": 2.1
+    },
+    {
+      "noc": "JPN",
+      "name": "Japan",
+      "year": 1964,
+      "season": 0,
+      "city": "Tokyo",
+      "golds": 14,
+      "baseline": 7,
+      "lift": 2.01
+    },
+    {
+      "noc": "JPN",
+      "name": "Japan",
+      "year": 1972,
+      "season": 1,
+      "city": "Sapporo",
+      "golds": 3,
+      "baseline": 1.6,
+      "lift": 1.83
+    },
+    {
+      "noc": "JPN",
+      "name": "Japan",
+      "year": 1998,
+      "season": 1,
+      "city": "Nagano",
+      "golds": 3,
+      "baseline": 1.6,
+      "lift": 1.83
+    },
+    {
+      "noc": "FRA",
+      "name": "France",
+      "year": 1968,
+      "season": 1,
+      "city": "Grenoble",
+      "golds": 4,
+      "baseline": 2.3,
+      "lift": 1.75
+    },
+    {
+      "noc": "GER",
+      "name": "Germany",
+      "year": 1972,
+      "season": 0,
+      "city": "Munich",
+      "golds": 31,
+      "baseline": 17.7,
+      "lift": 1.75
+    },
+    {
+      "noc": "ITA",
+      "name": "Italy",
+      "year": 1960,
+      "season": 0,
+      "city": "Rome",
+      "golds": 16,
+      "baseline": 9.3,
+      "lift": 1.71
+    },
+    {
+      "noc": "RUS",
+      "name": "Russia / USSR",
+      "year": 2014,
+      "season": 1,
+      "city": "Sochi",
+      "golds": 6,
+      "baseline": 3.5,
+      "lift": 1.7
+    },
+    {
+      "noc": "USA",
+      "name": "United States",
+      "year": 1996,
+      "season": 0,
+      "city": "Atlanta",
+      "golds": 59,
+      "baseline": 35.9,
+      "lift": 1.64
+    },
+    {
+      "noc": "AUS",
+      "name": "Australia",
+      "year": 1956,
+      "season": 0,
+      "city": "Melbourne",
+      "golds": 13,
+      "baseline": 8.1,
+      "lift": 1.6
+    },
+    {
+      "noc": "NOR",
+      "name": "Norway",
+      "year": 1994,
+      "season": 1,
+      "city": "Lillehammer",
+      "golds": 16,
+      "baseline": 10.5,
+      "lift": 1.53
+    },
+    {
+      "noc": "USA",
+      "name": "United States",
+      "year": 1984,
+      "season": 0,
+      "city": "Los Angeles",
+      "golds": 51,
+      "baseline": 35.9,
+      "lift": 1.42
+    },
+    {
+      "noc": "AUT",
+      "name": "Austria",
+      "year": 1964,
+      "season": 1,
+      "city": "Innsbruck",
+      "golds": 4,
+      "baseline": 2.9,
+      "lift": 1.4
+    },
+    {
+      "noc": "SWE",
+      "name": "Sweden",
+      "year": 1912,
+      "season": 0,
+      "city": "Stockholm",
+      "golds": 6,
+      "baseline": 4.4,
+      "lift": 1.37
+    },
+    {
+      "noc": "USA",
+      "name": "United States",
+      "year": 1980,
+      "season": 1,
+      "city": "Lake Placid",
+      "golds": 13,
+      "baseline": 9.9,
+      "lift": 1.31
+    },
+    {
+      "noc": "SUI",
+      "name": "Switzerland",
+      "year": 1948,
+      "season": 1,
+      "city": "St. Moritz",
+      "golds": 2,
+      "baseline": 1.5,
+      "lift": 1.29
+    },
+    {
+      "noc": "GER",
+      "name": "Germany",
+      "year": 1936,
+      "season": 0,
+      "city": "Berlin",
+      "golds": 22,
+      "baseline": 17.7,
+      "lift": 1.24
+    },
+    {
+      "noc": "GBR",
+      "name": "Great Britain",
+      "year": 1948,
+      "season": 0,
+      "city": "London",
+      "golds": 19,
+      "baseline": 16.6,
+      "lift": 1.15
+    },
+    {
+      "noc": "NED",
+      "name": "Netherlands",
+      "year": 1928,
+      "season": 0,
+      "city": "Amsterdam",
+      "golds": 4,
+      "baseline": 3.7,
+      "lift": 1.09
+    },
+    {
+      "noc": "USA",
+      "name": "United States",
+      "year": 1960,
+      "season": 1,
+      "city": "Squaw Valley",
+      "golds": 10,
+      "baseline": 9.9,
+      "lift": 1.01
+    },
+    {
+      "noc": "FRA",
+      "name": "France",
+      "year": 1924,
+      "season": 1,
+      "city": "Chamonix",
+      "golds": 2,
+      "baseline": 2.3,
+      "lift": 0.88
+    },
+    {
+      "noc": "FRA",
+      "name": "France",
+      "year": 1992,
+      "season": 1,
+      "city": "Albertville",
+      "golds": 2,
+      "baseline": 2.3,
+      "lift": 0.88
+    },
+    {
+      "noc": "GER",
+      "name": "Germany",
+      "year": 1936,
+      "season": 1,
+      "city": "Garmisch-Partenkirchen",
+      "golds": 6,
+      "baseline": 7.2,
+      "lift": 0.84
+    },
+    {
+      "noc": "CAN",
+      "name": "Canada",
+      "year": 1988,
+      "season": 1,
+      "city": "Calgary",
+      "golds": 4,
+      "baseline": 4.9,
+      "lift": 0.81
+    },
+    {
+      "noc": "USA",
+      "name": "United States",
+      "year": 1932,
+      "season": 0,
+      "city": "Los Angeles",
+      "golds": 28,
+      "baseline": 35.9,
+      "lift": 0.78
+    },
+    {
+      "noc": "FRA",
+      "name": "France",
+      "year": 1924,
+      "season": 0,
+      "city": "Paris",
+      "golds": 8,
+      "baseline": 11,
+      "lift": 0.73
+    },
+    {
+      "noc": "GRE",
+      "name": "Greece",
+      "year": 1896,
+      "season": 0,
+      "city": "Athens",
+      "golds": 1,
+      "baseline": 1.5,
+      "lift": 0.68
+    },
+    {
+      "noc": "USA",
+      "name": "United States",
+      "year": 1904,
+      "season": 0,
+      "city": "St. Louis",
+      "golds": 24,
+      "baseline": 35.9,
+      "lift": 0.67
+    },
+    {
+      "noc": "NOR",
+      "name": "Norway",
+      "year": 1952,
+      "season": 1,
+      "city": "Oslo",
+      "golds": 7,
+      "baseline": 10.5,
+      "lift": 0.67
+    },
+    {
+      "noc": "ITA",
+      "name": "Italy",
+      "year": 2006,
+      "season": 1,
+      "city": "Turin",
+      "golds": 2,
+      "baseline": 3,
+      "lift": 0.67
+    },
+    {
+      "noc": "GBR",
+      "name": "Great Britain",
+      "year": 1908,
+      "season": 0,
+      "city": "London",
+      "golds": 11,
+      "baseline": 16.6,
+      "lift": 0.66
+    },
+    {
+      "noc": "FIN",
+      "name": "Finland",
+      "year": 1952,
+      "season": 0,
+      "city": "Helsinki",
+      "golds": 1,
+      "baseline": 1.5,
+      "lift": 0.66
+    },
+    {
+      "noc": "FRA",
+      "name": "France",
+      "year": 1900,
+      "season": 0,
+      "city": "Paris",
+      "golds": 5,
+      "baseline": 11,
+      "lift": 0.45
+    },
+    {
+      "noc": "USA",
+      "name": "United States",
+      "year": 1932,
+      "season": 1,
+      "city": "Lake Placid",
+      "golds": 4,
+      "baseline": 9.9,
+      "lift": 0.4
+    },
+    {
+      "noc": "SUI",
+      "name": "Switzerland",
+      "year": 1928,
+      "season": 1,
+      "city": "St. Moritz",
+      "golds": 0,
+      "baseline": 1.5,
+      "lift": 0
+    },
+    {
+      "noc": "ITA",
+      "name": "Italy",
+      "year": 1956,
+      "season": 1,
+      "city": "Cortina d’Ampezzo",
+      "golds": 0,
+      "baseline": 3,
+      "lift": 0
+    },
+    {
+      "noc": "MEX",
+      "name": "Mexico",
+      "year": 1968,
+      "season": 0,
+      "city": "Mexico City",
+      "golds": 0,
+      "baseline": 1.1,
+      "lift": 0
+    }
+  ],
+  "avgHostLift": 1.67,
+  "concentration": [
+    {
+      "year": 1896,
+      "season": 0,
+      "top5Share": 0.816,
+      "hhi": 0.162
+    },
+    {
+      "year": 1900,
+      "season": 0,
+      "top5Share": 0.639,
+      "hhi": 0.1164
+    },
+    {
+      "year": 1904,
+      "season": 0,
+      "top5Share": 0.65,
+      "hhi": 0.135
+    },
+    {
+      "year": 1908,
+      "season": 0,
+      "top5Share": 0.704,
+      "hhi": 0.1236
+    },
+    {
+      "year": 1912,
+      "season": 0,
+      "top5Share": 0.561,
+      "hhi": 0.1035
+    },
+    {
+      "year": 1920,
+      "season": 0,
+      "top5Share": 0.476,
+      "hhi": 0.0794
+    },
+    {
+      "year": 1924,
+      "season": 0,
+      "top5Share": 0.55,
+      "hhi": 0.0915
+    },
+    {
+      "year": 1924,
+      "season": 1,
+      "top5Share": 0.737,
+      "hhi": 0.1413
+    },
+    {
+      "year": 1928,
+      "season": 0,
+      "top5Share": 0.586,
+      "hhi": 0.1046
+    },
+    {
+      "year": 1928,
+      "season": 1,
+      "top5Share": 0.7,
+      "hhi": 0.14
+    },
+    {
+      "year": 1932,
+      "season": 0,
+      "top5Share": 0.595,
+      "hhi": 0.1069
+    },
+    {
+      "year": 1932,
+      "season": 1,
+      "top5Share": 0.7,
+      "hhi": 0.13
+    },
+    {
+      "year": 1936,
+      "season": 0,
+      "top5Share": 0.58,
+      "hhi": 0.1003
+    },
+    {
+      "year": 1936,
+      "season": 1,
+      "top5Share": 0.8,
+      "hhi": 0.1552
+    },
+    {
+      "year": 1948,
+      "season": 0,
+      "top5Share": 0.607,
+      "hhi": 0.0984
+    },
+    {
+      "year": 1948,
+      "season": 1,
+      "top5Share": 0.647,
+      "hhi": 0.1107
+    },
+    {
+      "year": 1952,
+      "season": 0,
+      "top5Share": 0.553,
+      "hhi": 0.0808
+    },
+    {
+      "year": 1952,
+      "season": 1,
+      "top5Share": 0.618,
+      "hhi": 0.1055
+    },
+    {
+      "year": 1956,
+      "season": 0,
+      "top5Share": 0.607,
+      "hhi": 0.0974
+    },
+    {
+      "year": 1956,
+      "season": 1,
+      "top5Share": 0.676,
+      "hhi": 0.1228
+    },
+    {
+      "year": 1960,
+      "season": 0,
+      "top5Share": 0.552,
+      "hhi": 0.0829
+    },
+    {
+      "year": 1960,
+      "season": 1,
+      "top5Share": 0.717,
+      "hhi": 0.1257
+    },
+    {
+      "year": 1964,
+      "season": 0,
+      "top5Share": 0.521,
+      "hhi": 0.0765
+    },
+    {
+      "year": 1964,
+      "season": 1,
+      "top5Share": 0.612,
+      "hhi": 0.107
+    },
+    {
+      "year": 1968,
+      "season": 0,
+      "top5Share": 0.526,
+      "hhi": 0.0853
+    },
+    {
+      "year": 1968,
+      "season": 1,
+      "top5Share": 0.673,
+      "hhi": 0.1112
+    },
+    {
+      "year": 1972,
+      "season": 0,
+      "top5Share": 0.595,
+      "hhi": 0.0986
+    },
+    {
+      "year": 1972,
+      "season": 1,
+      "top5Share": 0.755,
+      "hhi": 0.1287
+    },
+    {
+      "year": 1976,
+      "season": 0,
+      "top5Share": 0.576,
+      "hhi": 0.0817
+    },
+    {
+      "year": 1976,
+      "season": 1,
+      "top5Share": 0.661,
+      "hhi": 0.1169
+    },
+    {
+      "year": 1980,
+      "season": 0,
+      "top5Share": 0.55,
+      "hhi": 0.0796
+    },
+    {
+      "year": 1980,
+      "season": 1,
+      "top5Share": 0.763,
+      "hhi": 0.1433
+    },
+    {
+      "year": 1984,
+      "season": 0,
+      "top5Share": 0.517,
+      "hhi": 0.0818
+    },
+    {
+      "year": 1984,
+      "season": 1,
+      "top5Share": 0.678,
+      "hhi": 0.1238
+    },
+    {
+      "year": 1988,
+      "season": 0,
+      "top5Share": 0.434,
+      "hhi": 0.0642
+    },
+    {
+      "year": 1988,
+      "season": 1,
+      "top5Share": 0.559,
+      "hhi": 0.0985
+    },
+    {
+      "year": 1992,
+      "season": 0,
+      "top5Share": 0.48,
+      "hhi": 0.0675
+    },
+    {
+      "year": 1992,
+      "season": 1,
+      "top5Share": 0.688,
+      "hhi": 0.1157
+    },
+    {
+      "year": 1994,
+      "season": 1,
+      "top5Share": 0.677,
+      "hhi": 0.1063
+    },
+    {
+      "year": 1996,
+      "season": 0,
+      "top5Share": 0.48,
+      "hhi": 0.0742
+    },
+    {
+      "year": 1998,
+      "season": 1,
+      "top5Share": 0.645,
+      "hhi": 0.1
+    },
+    {
+      "year": 2000,
+      "season": 0,
+      "top5Share": 0.489,
+      "hhi": 0.0684
+    },
+    {
+      "year": 2002,
+      "season": 1,
+      "top5Share": 0.654,
+      "hhi": 0.1103
+    },
+    {
+      "year": 2004,
+      "season": 0,
+      "top5Share": 0.505,
+      "hhi": 0.071
+    },
+    {
+      "year": 2006,
+      "season": 1,
+      "top5Share": 0.71,
+      "hhi": 0.118
+    },
+    {
+      "year": 2008,
+      "season": 0,
+      "top5Share": 0.514,
+      "hhi": 0.0726
+    },
+    {
+      "year": 2010,
+      "season": 1,
+      "top5Share": 0.701,
+      "hhi": 0.1096
+    },
+    {
+      "year": 2012,
+      "season": 0,
+      "top5Share": 0.546,
+      "hhi": 0.079
+    },
+    {
+      "year": 2014,
+      "season": 1,
+      "top5Share": 0.645,
+      "hhi": 0.11
+    },
+    {
+      "year": 2016,
+      "season": 0,
+      "top5Share": 0.558,
+      "hhi": 0.0839
+    },
+    {
+      "year": 2018,
+      "season": 1,
+      "top5Share": 0.636,
+      "hhi": 0.0984
+    },
+    {
+      "year": 2020,
+      "season": 0,
+      "top5Share": 0.587,
+      "hhi": 0.0833
+    },
+    {
+      "year": 2022,
+      "season": 1,
+      "top5Share": 0.654,
+      "hhi": 0.1054
+    },
+    {
+      "year": 2024,
+      "season": 0,
+      "top5Share": 0.55,
+      "hhi": 0.0779
+    }
+  ],
+  "movers": [
+    {
+      "noc": "GBR",
+      "name": "Great Britain",
+      "prior": 8.2,
+      "recent": 22.9,
+      "multiple": 2.78
+    },
+    {
+      "noc": "JPN",
+      "name": "Japan",
+      "prior": 6.8,
+      "recent": 11.8,
+      "multiple": 1.74
+    },
+    {
+      "noc": "BRA",
+      "name": "Brazil",
+      "prior": 2.9,
+      "recent": 4.7,
+      "multiple": 1.62
+    },
+    {
+      "noc": "NED",
+      "name": "Netherlands",
+      "prior": 3.1,
+      "recent": 4.9,
+      "multiple": 1.57
+    },
+    {
+      "noc": "CHN",
+      "name": "China",
+      "prior": 19.2,
+      "recent": 29,
+      "multiple": 1.51
+    },
+    {
+      "noc": "NZL",
+      "name": "New Zealand",
+      "prior": 1.4,
+      "recent": 2.1,
+      "multiple": 1.46
+    }
+  ],
+  "sportDominance": [
+    {
+      "sport": "Athletics",
+      "noc": "USA",
+      "name": "United States",
+      "share": 0.278,
+      "golds": 80,
+      "total": 288
+    },
+    {
+      "sport": "Swimming",
+      "noc": "USA",
+      "name": "United States",
+      "share": 0.266,
+      "golds": 59,
+      "total": 222
+    },
+    {
+      "sport": "Gymnastics",
+      "noc": "CHN",
+      "name": "China",
+      "share": 0.342,
+      "golds": 41,
+      "total": 120
+    },
+    {
+      "sport": "Wrestling",
+      "noc": "USA",
+      "name": "United States",
+      "share": 0.333,
+      "golds": 36,
+      "total": 108
+    },
+    {
+      "sport": "Cycling",
+      "noc": "GBR",
+      "name": "Great Britain",
+      "share": 0.242,
+      "golds": 32,
+      "total": 132
+    },
+    {
+      "sport": "Shooting",
+      "noc": "CHN",
+      "name": "China",
+      "share": 0.333,
+      "golds": 30,
+      "total": 90
+    },
+    {
+      "sport": "Rowing",
+      "noc": "USA",
+      "name": "United States",
+      "share": 0.31,
+      "golds": 26,
+      "total": 84
+    },
+    {
+      "sport": "Boxing",
+      "noc": "USA",
+      "name": "United States",
+      "share": 0.295,
+      "golds": 23,
+      "total": 78
+    },
+    {
+      "sport": "Speed Skating",
+      "noc": "CHN",
+      "name": "China",
+      "share": 0.329,
+      "golds": 23,
+      "total": 70
+    },
+    {
+      "sport": "Canoeing",
+      "noc": "GBR",
+      "name": "Great Britain",
+      "share": 0.229,
+      "golds": 22,
+      "total": 96
+    },
+    {
+      "sport": "Judo",
+      "noc": "FRA",
+      "name": "France",
+      "share": 0.233,
+      "golds": 21,
+      "total": 90
+    },
+    {
+      "sport": "Cross-Country Skiing",
+      "noc": "NOR",
+      "name": "Norway",
+      "share": 0.333,
+      "golds": 20,
+      "total": 60
+    }
+  ],
+  "allTimeTop": [
+    {
+      "noc": "USA",
+      "name": "United States",
+      "gold": 1343
+    },
+    {
+      "noc": "GER",
+      "name": "Germany",
+      "gold": 719
+    },
+    {
+      "noc": "GBR",
+      "name": "Great Britain",
+      "gold": 536
+    },
+    {
+      "noc": "CHN",
+      "name": "China",
+      "gold": 468
+    },
+    {
+      "noc": "RUS",
+      "name": "Russia / USSR",
+      "gold": 459
+    },
+    {
+      "noc": "FRA",
+      "name": "France",
+      "gold": 396
+    },
+    {
+      "noc": "ITA",
+      "name": "Italy",
+      "gold": 355
+    },
+    {
+      "noc": "JPN",
+      "name": "Japan",
+      "gold": 289
+    },
+    {
+      "noc": "CAN",
+      "name": "Canada",
+      "gold": 268
+    },
+    {
+      "noc": "NOR",
+      "name": "Norway",
+      "gold": 268
+    },
+    {
+      "noc": "AUS",
+      "name": "Australia",
+      "gold": 266
+    },
+    {
+      "noc": "SWE",
+      "name": "Sweden",
+      "gold": 212
+    }
+  ],
+  "quality": {
+    "source": "modelled",
+    "rawRows": 7621,
+    "keptRows": 7621,
+    "rejectedRows": 0,
+    "dedupedRows": 0,
+    "athleteRows": 7621,
+    "issues": {
+      "malformed": 0,
+      "badYear": 0,
+      "badSeason": 0,
+      "missingNoc": 0,
+      "missingSport": 0,
+      "negative": 0,
+      "duplicate": 0,
+      "empty": 0
+    }
+  }
+}

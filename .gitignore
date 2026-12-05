@@ -1,0 +1,9 @@
+node_modules
+dist
+.DS_Store
+*.local
+
+.dev-server.log
+
+# Kaggle source data (large); the derived src/data/*.json is committed instead
+data/raw/athlete_events.csv
